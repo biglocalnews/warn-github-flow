@@ -6,8 +6,8 @@ name = "pypi"
 [packages]
 et-xmlfile = "*"
 bln = "==2.3.18"
-warn-scraper = "==1.2.180"
 warn-transformer = "==1.3.427"
+warn-scraper = "==1.2.181"
 
 [dev-packages]
 pytest = "*"
