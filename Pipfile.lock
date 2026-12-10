@@ -1,7 +1,7 @@
 {
     "_meta": {
         "hash": {
-            "sha256": "c2800017607e6fc4184814f95da5e66a0fb12d2734ff4da083dc553534d28905"
+            "sha256": "708e522409bf3da1b5a2f1337eceec7548a0cdde0835d17b684927119beaf982"
         },
         "pipfile-spec": 6,
         "requires": {
@@ -1493,12 +1493,12 @@
         },
         "warn-transformer": {
             "hashes": [
-                "sha256:55ffd2915b24df13b268657b56c45546bf421caee26fe6e852f668f53351e410",
-                "sha256:f29e433e347a21462730efbe8ca24c3934329a0221d068b80b7987d7a5e0f2ab"
+                "sha256:0153bbe1e5f5634ae7bc579e478d3a78207af0a67425aa577f39769388bb8a28",
+                "sha256:0e8043c5da91025bae23eaba5d66cd034ce948dc91c9924d48a5cb7e88a95072"
             ],
             "index": "pypi",
             "markers": "python_version >= '3.10'",
-            "version": "==1.3.434"
+            "version": "==1.3.435"
         },
         "wassima": {
             "hashes": [
