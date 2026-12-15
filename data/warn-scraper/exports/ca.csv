@@ -137,7 +137,7 @@ notice_date,effective_date,received_date,company,city,num_employees,layoff_or_cl
 08/19/2026,10/19/2026,08/19/2026,"Stone Brewing CO., LLC - Citracado Parkway",,50,Closure Permanent,San Diego County,1999 Citracado Parkway  Escondido CA 92029,warn_report1.xlsx
 08/14/2026,10/13/2026,08/20/2026,"Flying Food Group, LLC",,72,Closure Permanent,San Mateo County,50 Adrian Ct  Burlingame CA 94010,warn_report1.xlsx
 08/12/2026,10/12/2026,08/20/2026,Silgan Containers,,120,Layoff Temporary,Stanislaus County,3250 Patterson Road  Riverbank CA 95367,warn_report1.xlsx
-08/19/2026,11/02/2026,08/20/2026,"Haas Automation, Inc.",,73,Relocation Permanent,Ventura County,2800 Sturgis Road  Oxnard CA 93030,warn_report1.xlsx
+08/19/2026,11/02/2026,08/20/2026,"Haas Automation, Inc.",,73,Layoff Permanent,Ventura County,2800 Sturgis Road  Oxnard CA 93030,warn_report1.xlsx
 08/21/2026,10/20/2026,08/21/2026,Blue Shield of California,,25,Layoff Permanent,Alameda County,601 12th Street  Oakland CA 94607,warn_report1.xlsx
 08/21/2026,10/20/2026,08/21/2026,Blue Shield of California (Building C),,1,Layoff Permanent,El Dorado County,"4203 Town Center Blvd., Building C  El Dorado Hills CA 95762",warn_report1.xlsx
 08/21/2026,10/20/2026,08/21/2026,Blue Shield of California (Building B),,12,Layoff Permanent,El Dorado County,"4203 Town Center Blvd., Building B  El Dorado Hills CA 95672",warn_report1.xlsx
@@ -356,7 +356,7 @@ notice_date,effective_date,received_date,company,city,num_employees,layoff_or_cl
 10/01/2026,11/30/2026,10/07/2026,ODS Technologies LP and Betfair Interactive US LLC,,2,Layoff Permanent,Los Angeles County,"6701 Center Drive West, Suite 160  Los Angeles CA 90045",warn_report1.xlsx
 10/06/2026,12/07/2026,10/07/2026,"Beachbody, LLC",,80,Layoff Permanent,Los Angeles County,400 North Continental Blvd.  El Segundo CA 90245,warn_report1.xlsx
 10/08/2026,12/07/2026,10/08/2026,Jacuzzi,,42,Closure Permanent,San Bernardino County,14525 Monte Vista Ave.  Chino CA 91710,warn_report1.xlsx
-10/07/2026,01/04/2027,10/08/2026,"Haas Automation, Inc.",,74,Relocation Permanent,Ventura County,2800 Sturgis Road  Oxnard CA 93030,warn_report1.xlsx
+10/07/2026,01/04/2027,10/08/2026,"Haas Automation, Inc.",,74,Layoff Permanent,Ventura County,2800 Sturgis Road  Oxnard CA 93030,warn_report1.xlsx
 10/09/2026,12/11/2026,10/09/2026,Sapporo U.S.A. - Executive Place,,1,Closure Permanent,San Diego County,2865 Executive Place  Escondido CA 92029,warn_report1.xlsx
 10/09/2026,12/11/2026,10/09/2026,Sapporo U.S.A - Citracado Parkway,,2,Closure Permanent,San Diego County,1999 Citracado Parkway  Escondido CA 92029,warn_report1.xlsx
 10/09/2026,12/09/2026,10/12/2026,Phillips 66 - Wilmington,,5,Closure Permanent,Los Angeles County,1660 W. Anaheim Street  Wilmington CA 90744,warn_report1.xlsx
@@ -577,6 +577,7 @@ notice_date,effective_date,received_date,company,city,num_employees,layoff_or_cl
 11/16/2026,01/15/2027,11/16/2026,"Sierra Monrovia CDJR, LLC",,32,Layoff Permanent,Los Angeles County,1450 S Shamrock Ave  Monrovia CA 91016,warn_report1.xlsx
 11/16/2026,01/15/2027,11/16/2026,"Sierra Monrovia Chevrolet, LLC",,74,Layoff Permanent,Los Angeles County,721 E Central Ave  Monrovia CA 91016,warn_report1.xlsx
 11/16/2026,01/15/2027,11/16/2026,"Sierra Monrovia Sub, LLC",,74,Layoff Permanent,Los Angeles County,735 E Central Ave.  Monrovia CA 91016,warn_report1.xlsx
+11/16/2026,01/07/2027,11/16/2026,"WSA Entertainment, LLC dbaParq Nightclub and Restaurants",,78,Closure Permanent,San Diego County,615 Broadway  San Diego CA 92101,warn_report1.xlsx
 11/10/2026,01/10/2027,11/16/2026,Ryder - 980 E Louise,,73,Layoff Permanent,San Joaquin County,980 E Louise  Lathrop CA 95330,warn_report1.xlsx
 11/10/2026,01/10/2027,11/16/2026,Ryder - 500 E. Louise Ave.,,10,Layoff Permanent,San Joaquin County,500 E Louise Ave.  Lathrop CA 95330,warn_report1.xlsx
 11/13/2026,01/01/2027,11/17/2026,Menzies Aviation,,12,Layoff Permanent,Los Angeles County,1 World Way  Los Angeles CA 90045,warn_report1.xlsx
@@ -644,16 +645,26 @@ notice_date,effective_date,received_date,company,city,num_employees,layoff_or_cl
 12/03/2026,02/04/2027,12/03/2026,"Newark Group, Inc. (Greif)",,15,Closure Permanent,San Joaquin County,800B W Church St  Stockton CA 95203,warn_report1.xlsx
 12/02/2026,03/31/2027,12/03/2026,Securitas,,55,Layoff Permanent,Ventura County,"2945 Townsgate Road, Suite 200  Thousand Oaks CA 91362",warn_report1.xlsx
 11/29/2026,12/02/2026,12/04/2026,"HV Randall Foods, LLC",,151,Closure Permanent,Los Angeles County,2905 East 50th Street  Vernon CA 90058,warn_report1.xlsx
-12/03/2026,02/02/2027,12/04/2026,Wisk Aero LLC,,477,Layoff Permanent,Santa Clara County,2700 Broderick Way  Mountain View CA 94043,warn_report1.xlsx
+12/03/2026,02/02/2027,12/04/2026,Wisk Aero LLC,,306,Layoff Permanent,Santa Clara County,2700 Broderick Way  Mountain View CA 94043,warn_report1.xlsx
 12/03/2026,02/02/2027,12/04/2026,Archer Aviation Inc. (77 Rio Robles Rd.),,8,Layoff Permanent,Santa Clara County,77 Rio Robles Rd.  San Jose CA 95134,warn_report1.xlsx
 12/03/2026,02/02/2027,12/04/2026,Archer Aviation Inc. (10 Tasman Drive),,4,Layoff Permanent,Santa Clara County,10 Tasman Drive  San Jose CA 95134,warn_report1.xlsx
 12/03/2026,02/02/2027,12/04/2026,Archer Aviation Inc. (190 W. Tasman Drive),,60,Layoff Permanent,Santa Clara County,190 W. Tasman Drive  San Jose CA 95134,warn_report1.xlsx
 12/03/2026,02/02/2027,12/04/2026,Archer Aviation Inc. (210 W. Tasman Drive),,13,Layoff Permanent,Santa Clara County,210 W. Tasman Drive  San Jose CA 95134,warn_report1.xlsx
 12/03/2026,02/02/2027,12/04/2026,Archer Aviation Inc. (Remote),,41,Layoff Permanent,Santa Clara County,77 Rio Robles Rd. (Remote)  San Jose CA 95134,warn_report1.xlsx
 11/29/2026,12/02/2026,12/07/2026,"HV Randall Foods, LLC",,166,Closure Permanent,Los Angeles County,2900 Ayers Avenue  Vernon CA 90058,warn_report1.xlsx
+11/29/2026,12/02/2026,12/07/2026,"HV Randall Foods, LLC",,22,Closure Permanent,Los Angeles County,603` Malburg Way  Los Angeles CA 90058,warn_report1.xlsx
+11/29/2026,12/02/2026,12/07/2026,"Jobbers Meat Packing Co., (Randall Foods) LLC",,135,Closure Permanent,Los Angeles County,3336 Fruitland Avenue  Los Angeles CA 90058,warn_report1.xlsx
+12/04/2026,01/18/2027,12/07/2026,Sempra Services Corporation,,99,Layoff Permanent,San Diego County,488 8th Avenue  San Diego CA 92101,warn_report1.xlsx
 12/08/2026,01/08/2027,12/08/2026,"Vevo, LLC",,33,Closure Permanent,Los Angeles County,"13160 Mindanao Way, Ste. 100B  Marina Del Rey CA 90292",warn_report1.xlsx
 12/09/2026,02/08/2027,12/09/2026,Sapporo U.S.A.,,2,Closure Permanent,San Diego County,2005 Harmony Grove Rd.  Escondido CA 92029,warn_report1.xlsx
 12/09/2026,02/02/2027,12/09/2026,"Enagic USA, Inc.",,49,Closure Permanent,Los Angeles County,4115 Spencer Street  Torrance CA 90503,warn_report1.xlsx
+12/09/2026,02/08/2027,12/10/2026,Alumis Inc,,79,Layoff Permanent,San Mateo County,280 East Grand Avenue  South San Francisco CA 94080,warn_report1.xlsx
+12/09/2026,02/08/2027,12/10/2026,"Capricor, Inc. - SD1",,88,Layoff Permanent,San Diego County,"10865 Road to the Cure, Suite 150  San Diego CA 92121",warn_report1.xlsx
+12/09/2026,02/08/2027,12/10/2026,"Capricor, Inc. - SD4",,34,Layoff Permanent,San Diego County,9625 Towne Centre Drive  San Diego CA 92121,warn_report1.xlsx
+11/30/2026,01/29/2027,12/10/2026,UPS,,94,Layoff Permanent,Yolo County,1380 Shore Street  West Sacramento CA 95691,warn_report1.xlsx
+12/09/2026,02/05/2027,12/11/2026,"Alcon Research, Inc.",,76,Layoff Permanent,Orange County,15800 Alton Pkwy  Irvine CA 92618,warn_report1.xlsx
+12/10/2026,01/12/2027,12/11/2026,Gap Inc.,,124,Layoff Permanent,San Francisco County,Two Folsom St.  San Francisco CA 94105,warn_report1.xlsx
+12/14/2026,01/29/2027,12/14/2026,"Avidity Biosciences, Inc.",,1,Layoff Permanent,San Diego County,3020 Callan Road  San Diego CA 92121,warn_report1.xlsx
 07/01/2025,09/02/2025,07/01/2025,Republic National Distributing Company,,104,Closure Permanent,Alameda County,,warn-report-for-7-1-25-to-6-30-26.pdf
 07/01/2025,07/01/2025,07/01/2025,Santa Fe Springs Swap Meet,,109,Layoff Not known at this time,Los Angeles County,,warn-report-for-7-1-25-to-6-30-26.pdf
 06/27/2025,08/26/2025,07/01/2025,Pocino Foods Company,,124,Closure Permanent,Los Angeles County,,warn-report-for-7-1-25-to-6-30-26.pdf
