@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>React System</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link href="/Content/Site.css" rel="stylesheet" type="text/css" />
+    <link href="/Content/bootstrap.css" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+    <link rel="stylesheet" href="//code.jquery.com/ui/1.12.1/themes/base/jquery-ui.css">
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.10.6/moment.min.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+    <script src="/Scripts/jquery-3.3.1.min.js"></script>
+    <script src="/Scripts/jquery.validate.min.js"></script>
+    <script src="/Scripts/jquery.validate.unobtrusive.js"></script>
+
+
+</head>
+<body>
+    <!-- Header-->
+    <div class="px-home-header-Image px-home-header">
+
+    </div>
+    <div class="px-nav-bar-header">
+        <ul class="top-nav-bar">
+            
+        </ul>
+    </div>
+
+    <!-- Body and Footer -->
+    <div class="page">
+        <header>
+            <div class="siteTitle">Rapid Response System</div>
+        </header>
+        <section id="mainBody">
+            
+<head>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link href="/Content/Site.css" rel="stylesheet" type="text/css" />
+    <link href="/Content/bootstrap.css" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+    <link rel="stylesheet" href="//code.jquery.com/ui/1.12.1/themes/base/jquery-ui.css">
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.10.6/moment.min.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+    <script src="/Scripts/jquery-3.3.1.min.js"></script>
+    <script src="/Scripts/jquery.validate.min.js"></script>
+
+</head>
+
+<br />
+<p align="center">
+    <font face="Arial Black" size="6">
+        2026 Worker Adjustment and Retraining Notification Notices
+    </font>
+</p>
+<br />
+
+<form action="/WarnList/Records" method="post">    <div class="container-fluid">
+        <div class="container">
+            <div class="panel panel-default" style="text-align: left">
+                <div class="panel-heading">
+                    <h3>Search</h3>
+                </div>
+
+                <div class="panel-body">
+                    <div class="row">
+                        <div class="col-xs-12 col-sm-12 col-md-2 col-lg-2  editor-label" style="text-align: right">
+                            <label for="CompanyName">Company Name</label>
+                        </div>
+                        <div class="col-xs-12 col-sm-12 col-md-2 col-lg-2 editor-field" style="text-align: left">
+                            <input class="text-box single-line" id="CompanyName" name="CompanyName" type="text" value="" />
+                            <input id="CompanyName" name="CompanyName" type="hidden" value="" />
+                            <input data-val="true" data-val-number="The field Year must be a number." data-val-required="The Year field is required." id="Year" name="Year" type="hidden" value="2026" year="2026" />
+                        </div>
+                        <div class="col-xs-12 col-sm-12 col-md-2 col-lg-2  editor-label" style="text-align: right">
+                            <label for="LWDB">LWDB</label>
+                        </div>
+                        <div class="col-xs-12 col-sm-12 col-md-2 col-lg-2 editor-field" style="text-align: left">
+                            <input class="text-box single-line" id="LWDB" name="LWDB" type="text" value="" />
+                            <input id="LWDB" name="LWDB" type="hidden" value="" />
+                        </div>
+                    </div>
+
+
+                    <br />
+                    <div class="row">
+                        <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12" style="text-align: center">
+                            <button class="btn btn-primary" type="submit">Search</button>
+                            <input type="submit" value="Clear" class="btn btn-primary" id="btnClear" name="clearButton" />
+                        </div>
+                    </div>
+                </div>
+                <br />
+
+                <div id="DivGrid" style="text-align:center;">
+                            <div style="text-align:left;"><strong></strong> | 228 <label for="Record_s__found">Record(s) found</label></div>
+    <table class="PGrid" id="DataTable">
+    <thead>
+        <tr class="Header">
+            <th scope="col">
+<a href="/WarnList/Records?year=2026&amp;sort=CompanyName&amp;sortdir=ASC">Company Name</a>            </th>
+            <th scope="col">
+<a href="/WarnList/Records?year=2026&amp;sort=WARNReceivedByStateDate&amp;sortdir=ASC">State Notification Date</a>            </th>
+            <th scope="col">
+<a href="/WarnList/Records?year=2026&amp;sort=LayOffDate&amp;sortdir=ASC">Layoff Date</a>            </th>
+            <th scope="col">
+<a href="/WarnList/Records?year=2026&amp;sort=EmpAffected&amp;sortdir=ASC">Employees Affected</a>            </th>
+            <th scope="col">
+<a href="/WarnList/Records?year=2026&amp;sort=Industry&amp;sortdir=ASC">Industry</a>            </th>
+            <th scope="col">
+<a href="/WarnList/Records?year=2026&amp;sort=Attachment&amp;sortdir=ASC">Attachment</a>            </th>
+        </tr>
+    </thead>
+    <tfoot>
+        <tr >
+            <td colspan="6"><a href="/WarnList/Records?year=2026&amp;page=2">&lt;</a> <a href="/WarnList/Records?year=2026&amp;page=1">1</a> <a href="/WarnList/Records?year=2026&amp;page=2">2</a> 3 </td>
+        </tr>
+    </tfoot>
+    <tbody>
+        <tr>
+            <td><b>Innodata Services, LLC</b> </br>1615 South Congress Avenue, Suite 103, Delray Beach Florida</br></br>LUTZ, FL, 33647</td>
+            <td>02-03-26</td>
+            <td>02-06-26</br><i> thru </i> </br>03-13-26</td>
+            <td>1</td>
+            <td>Information</td>
+            <td><input type='button' id='download' value='Download' onclick='DownloadFile(200);' /><input type = 'hidden' id = 'FPath200' name = 'FPath200' value = 'Innodata+Services%2c+LLC.pdf' /></td>
+        </tr>
+        <tr>
+            <td><b>Innodata Services, LLC</b> </br>1615 South Congress Avenue, Suite 103, Delray Beach Florida</br></br>OVIEDO, FL, 32762</td>
+            <td>02-03-26</td>
+            <td>02-06-26</br><i> thru </i> </br>03-13-26</td>
+            <td>1</td>
+            <td>Information</td>
+            <td><input type='button' id='download' value='Download' onclick='DownloadFile(201);' /><input type = 'hidden' id = 'FPath201' name = 'FPath201' value = 'Innodata+Services%2c+LLC.pdf' /></td>
+        </tr>
+        <tr>
+            <td><b>Bahama Breeze</b> </br>12395 SW 88th Street</br></br>MIAMI, FL, 33186</td>
+            <td>02-03-26</td>
+            <td>04-05-26</br><i> thru </i> </br>04-05-26</td>
+            <td>77</td>
+            <td>Accommodation and Food Services</td>
+            <td><input type='button' id='download' value='Download' onclick='DownloadFile(202);' /><input type = 'hidden' id = 'FPath202' name = 'FPath202' value = 'Bahama+Breeze+02.2026.pdf' /></td>
+        </tr>
+        <tr>
+            <td><b>Bahama Breeze</b> </br>11000 Pines Blvd</br></br>PEMBROKE PINES, FL, 33028</td>
+            <td>02-03-26</td>
+            <td>04-05-26</br><i> thru </i> </br>04-05-26</td>
+            <td>75</td>
+            <td>Accommodation and Food Services</td>
+            <td><input type='button' id='download' value='Download' onclick='DownloadFile(203);' /><input type = 'hidden' id = 'FPath203' name = 'FPath203' value = 'Bahama+Breeze+02.2026.pdf' /></td>
+        </tr>
+        <tr>
+            <td><b>Bahama Breeze</b> </br>1251 W Osceola Parkway</br></br>KISSIMMEE, FL, 34741</td>
+            <td>02-03-26</td>
+            <td>04-05-26</br><i> thru </i> </br>04-05-26</td>
+            <td>75</td>
+            <td>Accommodation and Food Services</td>
+            <td><input type='button' id='download' value='Download' onclick='DownloadFile(204);' /><input type = 'hidden' id = 'FPath204' name = 'FPath204' value = 'Bahama+Breeze+02.2026.pdf' /></td>
+        </tr>
+        <tr>
+            <td><b>Bahama Breeze</b> </br>1540 Rinehart Road</br></br>SANFORD, FL, 32771</td>
+            <td>02-03-26</td>
+            <td>04-05-26</br><i> thru </i> </br>04-05-26</td>
+            <td>75</td>
+            <td>Accommodation and Food Services</td>
+            <td><input type='button' id='download' value='Download' onclick='DownloadFile(205);' /><input type = 'hidden' id = 'FPath205' name = 'FPath205' value = 'Bahama+Breeze+02.2026.pdf' /></td>
+        </tr>
+        <tr>
+            <td><b>Bahama Breeze</b> </br>10205 River Coast Drive</br></br>JACKSONVILLE, FL, 32246</td>
+            <td>02-03-26</td>
+            <td>04-05-26</br><i> thru </i> </br>04-05-26</td>
+            <td>75</td>
+            <td>Accommodation and Food Services</td>
+            <td><input type='button' id='download' value='Download' onclick='DownloadFile(206);' /><input type = 'hidden' id = 'FPath206' name = 'FPath206' value = 'Bahama+Breeze+02.2026.pdf' /></td>
+        </tr>
+        <tr>
+            <td><b>Naples Grande Beach Resort</b> </br>475 Seagate Drive</br></br>NAPLES, FL, 34103</td>
+            <td>01-27-26</td>
+            <td>04-03-26</br><i> thru </i> </br>04-12-26</td>
+            <td>235</td>
+            <td>Accommodation and Food Services</td>
+            <td><input type='button' id='download' value='Download' onclick='DownloadFile(207);' /><input type = 'hidden' id = 'FPath207' name = 'FPath207' value = 'Naples+Grande+Warn+Notice.pdf' /></td>
+        </tr>
+        <tr>
+            <td><b>Aimbridge</b> </br>340 Biscayne Boulevard</br></br>MIAMI, FL, 33132</td>
+            <td>01-23-26</td>
+            <td>03-24-26</br><i> thru </i> </br>04-09-26</td>
+            <td>66</td>
+            <td>Accommodation and Food Services</td>
+            <td><input type='button' id='download' value='Download' onclick='DownloadFile(208);' /><input type = 'hidden' id = 'FPath208' name = 'FPath208' value = 'Aimbridge.pdf' /></td>
+        </tr>
+        <tr>
+            <td><b>Saks & Company LLC</b> </br>2784 Executive Way</br></br>MIRAMAR, FL, 33025</td>
+            <td>01-23-26</td>
+            <td>03-27-26</br><i> thru </i> </br>04-30-26</td>
+            <td>74</td>
+            <td>Retail Trade</td>
+            <td><input type='button' id='download' value='Download' onclick='DownloadFile(209);' /><input type = 'hidden' id = 'FPath209' name = 'FPath209' value = 'SAKS.pdf' /></td>
+        </tr>
+        <tr>
+            <td><b>Paradies Lagardere FL EE Dining, LLC</b> </br>9702 Jeff fuqua blvd</br></br>ORLANDO, FL, 32827</td>
+            <td>01-23-26</td>
+            <td>01-23-26</br><i> thru </i> </br>01-23-26</td>
+            <td>87</td>
+            <td>Accommodation and Food Services</td>
+            <td><input type='button' id='download' value='Download' onclick='DownloadFile(210);' /><input type = 'hidden' id = 'FPath210' name = 'FPath210' value = 'Paradies+Lagardere.pdf' /></td>
+        </tr>
+        <tr>
+            <td><b>ECS Federal, LLC</b> </br>12211 Science Drive</br></br>ORLANDO, FL, 32826</td>
+            <td>01-23-26</td>
+            <td>02-14-26</br><i> thru </i> </br>02-14-26</td>
+            <td>117</td>
+            <td>Information</td>
+            <td><input type='button' id='download' value='Download' onclick='DownloadFile(211);' /><input type = 'hidden' id = 'FPath211' name = 'FPath211' value = 'ECS.pdf' /></td>
+        </tr>
+        <tr>
+            <td><b>Host International, Inc.</b> </br>1 Jeff Fuqua Blvd</br></br>ORLANDO, FL, 32827</td>
+            <td>01-16-26</td>
+            <td>01-30-26</br><i> thru </i> </br>03-13-26</td>
+            <td>122</td>
+            <td>Transportation and Warehousing</td>
+            <td><input type='button' id='download' value='Download' onclick='DownloadFile(212);' /><input type = 'hidden' id = 'FPath212' name = 'FPath212' value = 'HMS+Host+08.31.2026.pdf' /></td>
+        </tr>
+        <tr>
+            <td><b>TelaForce, LLC</b> </br>73 Eglin Parkway, Suite 303</br></br>FORT WALTON BEACH, FL, 32548</td>
+            <td>01-19-26</td>
+            <td>03-20-26</br><i> thru </i> </br>03-20-26</td>
+            <td>59</td>
+            <td>Professional, Scientific, and Technical Services</td>
+            <td><input type='button' id='download' value='Download' onclick='DownloadFile(213);' /><input type = 'hidden' id = 'FPath213' name = 'FPath213' value = 'TelaForce.pdf' /></td>
+        </tr>
+        <tr>
+            <td><b>SMBC MANUBANK</b> </br>Ponte Vedra</br>515 South Figueroa Street Los Angeles, CA 90071</br>PONTE VEDRA BEACH, FL, 32082</td>
+            <td>01-08-26</td>
+            <td>03-10-26</br><i> thru </i> </br>03-10-26</td>
+            <td>1</td>
+            <td>Finance and Insurance</td>
+            <td><input type='button' id='download' value='Download' onclick='DownloadFile(214);' /><input type = 'hidden' id = 'FPath214' name = 'FPath214' value = 'SMBC+MANUBANK.pdf' /></td>
+        </tr>
+        <tr>
+            <td><b>SMBC MANUBANK</b> </br>Jacksonville</br>515 South Figueroa Street Los Angeles, CA 90071</br>JACKSONVILLE, FL, 32099</td>
+            <td>01-08-26</td>
+            <td>03-10-26</br><i> thru </i> </br>03-10-26</td>
+            <td>4</td>
+            <td>Finance and Insurance</td>
+            <td><input type='button' id='download' value='Download' onclick='DownloadFile(215);' /><input type = 'hidden' id = 'FPath215' name = 'FPath215' value = 'SMBC+MANUBANK.pdf' /></td>
+        </tr>
+        <tr>
+            <td><b>SMBC MANUBANK</b> </br>Land O Lakes</br>515 South Figueroa Street Los Angeles, CA 90071</br>LAND O LAKES, FL, 33599</td>
+            <td>01-08-26</td>
+            <td>03-10-26</br><i> thru </i> </br>03-10-26</td>
+            <td>1</td>
+            <td>Finance and Insurance</td>
+            <td><input type='button' id='download' value='Download' onclick='DownloadFile(216);' /><input type = 'hidden' id = 'FPath216' name = 'FPath216' value = 'SMBC+MANUBANK.pdf' /></td>
+        </tr>
+        <tr>
+            <td><b>SMBC MANUBANK</b> </br>Fort Myers</br>515 South Figueroa Street Los Angeles, CA 90071</br>FORT MYERS, FL, 33901</td>
+            <td>01-08-26</td>
+            <td>03-10-26</br><i> thru </i> </br>03-10-26</td>
+            <td>1</td>
+            <td>Finance and Insurance</td>
+            <td><input type='button' id='download' value='Download' onclick='DownloadFile(217);' /><input type = 'hidden' id = 'FPath217' name = 'FPath217' value = 'SMBC+MANUBANK.pdf' /></td>
+        </tr>
+        <tr>
+            <td><b>SMBC MANUBANK</b> </br>Marco Island</br>515 South Figueroa Street Los Angeles, CA 90071</br>MARCO ISLAND, FL, 34145</td>
+            <td>01-08-26</td>
+            <td>03-10-26</br><i> thru </i> </br>03-10-26</td>
+            <td>1</td>
+            <td>Finance and Insurance</td>
+            <td><input type='button' id='download' value='Download' onclick='DownloadFile(218);' /><input type = 'hidden' id = 'FPath218' name = 'FPath218' value = 'SMBC+MANUBANK.pdf' /></td>
+        </tr>
+        <tr>
+            <td><b>SMBC MANUBANK</b> </br>Orlando</br>515 South Figueroa Street Los Angeles, CA 9007</br>ORLANDO, FL, 32789</td>
+            <td>01-08-26</td>
+            <td>03-10-26</br><i> thru </i> </br>03-10-26</td>
+            <td>1</td>
+            <td>Finance and Insurance</td>
+            <td><input type='button' id='download' value='Download' onclick='DownloadFile(219);' /><input type = 'hidden' id = 'FPath219' name = 'FPath219' value = 'SMBC+MANUBANK.pdf' /></td>
+        </tr>
+        <tr>
+            <td><b>SMBC MANUBANK</b> </br>Valrico</br>515 South Figueroa Street Los Angeles, CA 90071</br>VALRICO, FL, 33527</td>
+            <td>01-08-26</td>
+            <td>03-10-26</br><i> thru </i> </br>03-10-26</td>
+            <td>1</td>
+            <td>Finance and Insurance</td>
+            <td><input type='button' id='download' value='Download' onclick='DownloadFile(220);' /><input type = 'hidden' id = 'FPath220' name = 'FPath220' value = 'SMBC+MANUBANK.pdf' /></td>
+        </tr>
+        <tr>
+            <td><b>SMBC MANUBANK</b> </br>Indialantic</br>515 South Figueroa Street Los Angeles, CA 90071</br>INDIALANTIC, FL, 32903</td>
+            <td>01-08-26</td>
+            <td>03-10-26</br><i> thru </i> </br>03-10-26</td>
+            <td>1</td>
+            <td>Finance and Insurance</td>
+            <td><input type='button' id='download' value='Download' onclick='DownloadFile(221);' /><input type = 'hidden' id = 'FPath221' name = 'FPath221' value = 'SMBC+MANUBANK.pdf' /></td>
+        </tr>
+        <tr>
+            <td><b>SMBC MANUBANK</b> </br>Bradenton</br>515 South Figueroa Street Los Angeles, CA 90071</br>BRADENTON, FL, 34207</td>
+            <td>01-08-26</td>
+            <td>03-10-26</br><i> thru </i> </br>03-10-26</td>
+            <td>1</td>
+            <td>Finance and Insurance</td>
+            <td><input type='button' id='download' value='Download' onclick='DownloadFile(222);' /><input type = 'hidden' id = 'FPath222' name = 'FPath222' value = 'SMBC+MANUBANK.pdf' /></td>
+        </tr>
+        <tr>
+            <td><b>SMBC MANUBANK</b> </br>Miami</br>515 South Figueroa Street Los Angeles, CA 90071</br>MIAMI, FL, 33101</td>
+            <td>01-08-26</td>
+            <td>03-10-26</br><i> thru </i> </br>03-10-26</td>
+            <td>1</td>
+            <td>Finance and Insurance</td>
+            <td><input type='button' id='download' value='Download' onclick='DownloadFile(223);' /><input type = 'hidden' id = 'FPath223' name = 'FPath223' value = 'SMBC+MANUBANK.pdf' /></td>
+        </tr>
+        <tr>
+            <td><b>SMBC MANUBANK</b> </br>Bonita Springs</br>515 South Figueroa Street Los Angeles, CA 90071</br>BONITA SPRINGS, FL, 33931</td>
+            <td>01-08-26</td>
+            <td>03-10-26</br><i> thru </i> </br>03-10-26</td>
+            <td>1</td>
+            <td>Finance and Insurance</td>
+            <td><input type='button' id='download' value='Download' onclick='DownloadFile(224);' /><input type = 'hidden' id = 'FPath224' name = 'FPath224' value = 'SMBC+MANUBANK.pdf' /></td>
+        </tr>
+        <tr>
+            <td><b>Chemours</b> </br>7775 South CR 228</br></br>MACCLENNY, FL, 32063</td>
+            <td>01-05-26</td>
+            <td>03-06-26</br><i> thru </i> </br>03-06-26</td>
+            <td>19</td>
+            <td>Mining</td>
+            <td><input type='button' id='download' value='Download' onclick='DownloadFile(225);' /><input type = 'hidden' id = 'FPath225' name = 'FPath225' value = 'Chemours.pdf' /></td>
+        </tr>
+        <tr>
+            <td><b>Chemours</b> </br>Starke Site 5222 Treat Road</br></br>STARKE, FL, 32091</td>
+            <td>01-05-26</td>
+            <td>03-06-26</br><i> thru </i> </br>03-06-26</td>
+            <td>12</td>
+            <td>Mining</td>
+            <td><input type='button' id='download' value='Download' onclick='DownloadFile(226);' /><input type = 'hidden' id = 'FPath226' name = 'FPath226' value = 'Chemours.pdf' /></td>
+        </tr>
+        <tr>
+            <td><b>Chemours</b> </br>Trail Ridge South Mine 5222 Treat Road,</br></br>STARKE, FL, 32063</td>
+            <td>01-05-26</td>
+            <td>03-06-26</br><i> thru </i> </br>03-06-26</td>
+            <td>44</td>
+            <td>Mining</td>
+            <td><input type='button' id='download' value='Download' onclick='DownloadFile(227);' /><input type = 'hidden' id = 'FPath227' name = 'FPath227' value = 'Chemours.pdf' /></td>
+        </tr>
+    </tbody>
+    </table>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+</form><script type="text/javascript">
+    function DownloadFile(fileNo) {
+
+        var FileNumber = "FPath" + fileNo;
+        var fileName = $('input[name="'+FileNumber+'"]').val();
+        var filedata = new FormData();
+        //alert(fileName);
+        filedata.append("file", fileName);
+
+        $.ajax({
+            url: '/WarnList/Download',
+            type: "POST",
+            contentType: false,
+            processData: false,
+            data: filedata,
+            success: function (successValue)
+            {
+                //alert(successValue.responseText);
+                //alert(successValue.exactFileName);
+
+                if (successValue.success) {
+                    window.location = '/WarnList/DownloadAzureFile?file=' + successValue.exactFileName;
+                }
+                else {
+                    alert(successValue.responseText);
+                }
+            }
+        });
+    }
+</script>
+
+        </section>
+    </div>
+    <br />
+    <br />
+    <div>
+        <footer>
+            <div style="height: 70px; width: 100%; background-color: #202452; position:fixed; bottom: 0;">
+    <div style="background: #202452;">
+        <div class="row">
+            <div class="col-md-12">
+                <img src="/Content/Image/floridacommerce-appfooter.jpg" /><br />
+            </div>
+        </div>
+    </div>
+</div>
+
+   
+        </footer>
+    </div>
+</body>
+</html>
+<script type="text/javascript">
+    $(function () {
+        $.ajaxSetup({
+            // ajaxSetup code here...
+        })
+        // Set the focus to the first textbox on every form in the app
+
+        $("input[type=text]").first().focus();
+    });
+</script>
